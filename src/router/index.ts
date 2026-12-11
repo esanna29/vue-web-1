@@ -1,3 +1,4 @@
+import Canvas from '../paginae/canvas/Canvas.vue';
 import { createRouter, createWebHashHistory } from 'vue-router';
 import Domus from '../paginae/domus/Domus.vue';
 import Batman from '../paginae/batman/Batman.vue';
@@ -14,6 +15,11 @@ export const router = createRouter({
       path: '/',
       name: 'home',
       component: Domus
+    },
+     {
+      path: '/canvas',
+      name: 'canvas',
+      component: Canvas
     },
     {
       path: '/batman',
@@ -62,6 +68,7 @@ export const router = createRouter({
       name: 'indecision',
       component: Responsum
     },
+
     {
       path: '/:pathMatch(.*)*',
       redirect: '/'

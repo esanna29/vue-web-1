@@ -46,6 +46,9 @@ const cumKeyPressusEnter = (eventus: KeyboardEvent) => {
   Aprendiendo a crear aplicaciones web
 </p>
     <div class="scale-90">
+      <Button variant="domus" class="mr-2">
+  <RouterLink to="/canvas">Canvas</RouterLink>
+</Button>
       <Dialog
   :open="dialogApertaEst"
   @update:open="dialogApertaEst = $event"
